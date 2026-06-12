@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Flag Quiz Pro</string>
+    <string name="enter_name_hint">Your Name</string>
+    <string name="start_button">START QUIZ</string>
+    <string name="submit_button">SUBMIT</string>
+    <string name="finish_button">FINISH</string>
+    <string name="next_button">NEXT QUESTION</string>
+    <string name="score_text">Your Score: %1$d/%2$d</string>
+    <string name="congratulations">Great Job!</string>
+    <string name="ready_challenge">Master the Flags</string>
+    <string name="test_knowledge">Test your global knowledge</string>
+    <string name="identify_flag">Identify the country this flag belongs to.</string>
+</resources>

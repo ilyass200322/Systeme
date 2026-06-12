@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color>
+    <color name="light_gray">#D3D3D3</color>
+    <color name="movie_black_light">#1A1A1A</color>
+    <color name="movie_green">#00E676</color>
+    <color name="movie_green_dark">#00C853</color>
+    <color name="movie_grey">#BDBDBD</color>
+    <color name="purple_200">#00E676</color>
+    <color name="purple_500">#00C853</color>
+    <color name="purple_700">#008A3D</color>
+    <color name="teal_200">#00E676</color>
+    <color name="teal_700">#00C853</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Flag Quiz Pro</string>
+    <string name="congratulations">Great Job!</string>
+    <string name="enter_name_hint">Your Name</string>
+    <string name="finish_button">FINISH</string>
+    <string name="identify_flag">Identify the country this flag belongs to.</string>
+    <string name="next_button">NEXT QUESTION</string>
+    <string name="ready_challenge">Master the Flags</string>
+    <string name="score_text">Your Score: %1$d/%2$d</string>
+    <string name="start_button">START QUIZ</string>
+    <string name="submit_button">SUBMIT</string>
+    <string name="test_knowledge">Test your global knowledge</string>
+    <style name="OptionTextStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:background">@drawable/default_option_border_bg</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">@color/movie_grey</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="Theme.QuizApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/movie_green</item>
+        <item name="colorPrimaryVariant">@color/movie_green_dark</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/movie_green</item>
+        <item name="colorSecondaryVariant">@color/movie_green_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+</resources>

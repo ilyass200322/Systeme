@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_correct_option_border_bg.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\correct_option_border_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\layout_activity_leaderboard.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_leaderboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_custom_progress_bar.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\custom_progress_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_baseline_lock_28.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\baseline_lock_28.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_default_option_border_bg.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\default_option_border_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\layout_activity_quiz_questions.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_quiz_questions.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_baseline_mail_28.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\baseline_mail_28.xml"
+    },
+    {
+        "merged": "com.example.quizapp-merged_res-29:/layout_activity_splash.xml.flat",
+        "source": "com.example.quizapp-main-31:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\layout_activity_result.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_result.xml"
+    },
+    {
+        "merged": "com.example.quizapp-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.example.quizapp-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_selected_option_border_bg.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\selected_option_border_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_logoo.jpg.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\logoo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_wrong_option_border_bg.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\wrong_option_border_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\layout_item_review.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\item_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\drawable_baseline_person_28.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\drawable\\baseline_person_28.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\layout_activity_review.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\anim_shake.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\anim\\shake.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-merged_res-29:\\layout_item_score.xml.flat",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\item_score.xml"
+    }
+]

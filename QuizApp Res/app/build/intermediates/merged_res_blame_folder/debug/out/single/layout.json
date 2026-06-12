@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-mergeDebugResources-28:\\layout\\item_review.xml",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\item_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-mergeDebugResources-28:\\layout\\activity_quiz_questions.xml",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_quiz_questions.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-mergeDebugResources-28:\\layout\\activity_leaderboard.xml",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_leaderboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-mergeDebugResources-28:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-mergeDebugResources-28:\\layout\\item_score.xml",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\item_score.xml"
+    },
+    {
+        "merged": "com.example.quizapp-mergeDebugResources-28:/layout/activity_splash.xml",
+        "source": "com.example.quizapp-main-31:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-mergeDebugResources-28:\\layout\\activity_review.xml",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-mergeDebugResources-28:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.example.quizapp-mergeDebugResources-28:/layout/activity_main.xml",
+        "source": "com.example.quizapp-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-mergeDebugResources-28:\\layout\\activity_result.xml",
+        "source": "C:\\Users\\Asus\\.gradle\\daemon\\8.5\\com.example.quizapp-main-31:\\layout\\activity_result.xml"
+    }
+]
